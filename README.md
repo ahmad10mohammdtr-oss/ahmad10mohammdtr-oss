@@ -5,7 +5,7 @@
 ---
 
 ## Featured Projects
-- **[Smart Hospital Patient Monitoring System](https://github.com/ahmad10mohammdtr-oss/smart-hospital-monitoring)** — Real-time patient safety system combining **YOLOv8-Pose** fall detection, multithreaded voice SOS detection, **SQLite** event logging with anti-spam cooldowns, an **Arduino Uno** hardware node (LM35 temperature sensor, LEDs, active buzzer), and a **React + GSAP** dashboard.
+- **[Smart Hospital Patient Monitoring System](https://github.com/ahmad10mohammdtr-oss/smart-hospital-monitoring)** — Real-time patient safety system combining **YOLOv8-Pose** fall detection, multithreaded voice SOS detection, **SQLite** event logging with anti-spam cooldowns, an **Arduino Uno** hardware node (LM35 temperature sensor, LEDs, active buzzer), **FastAPI** backend integration, and a **React + GSAP** dashboard.
   
 - **[perfume-qc-platform](https://github.com/ahmad10mohammdtr-oss/perfume-qc-platform)** — End-to-end automated visual quality control platform for perfume production lines using **OpenCV** (fill level, cap alignment, label inspection, defect snapshots), **FastAPI**, **SQLite**, and a **Next.js** monitoring dashboard.
 
