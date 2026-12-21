@@ -37,3 +37,4 @@ Open to **internships, software/AI engineering roles, and custom project develop
 - **GitHub:** [ahmad10mohammdtr-oss](https://github.com/ahmad10mohammdtr-oss)
 - **Instagram:** [@z2_ax1](https://www.instagram.com/z2_ax1/)
 - **WhatsApp:** [Chat on WhatsApp](https://wa.me/963985422438)
+- **LinkedIn:** [Ahmad Bali](https://www.linkedin.com/in/ahmad-bali-a50b11362)
