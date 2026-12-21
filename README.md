@@ -9,7 +9,6 @@
   
 - **[perfume-qc-platform](https://github.com/ahmad10mohammdtr-oss/perfume-qc-platform)** — End-to-end automated visual quality control platform for perfume production lines using **OpenCV** (fill level, cap alignment, label inspection, defect snapshots), **FastAPI**, **SQLite**, and a **Next.js** monitoring dashboard.
 
-- 
 - **AI-Assisted ICU Monitoring** — Intelligent critical-care monitoring system designed to support patient follow-up and structured alerts.
 
 ---
